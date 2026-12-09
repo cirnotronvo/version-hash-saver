@@ -4,5 +4,11 @@
     "version": "0.749.0.7491426",
     "clientVersionUpload": "version-7f4fdf0456f844a4",
     "bootstrapperVersion": ""
+  },
+  {
+    "observedAt": "2026-12-09T21:00:05.243Z",
+    "version": "0.750.0.7502041",
+    "clientVersionUpload": "version-1c723b482cbb4ba4",
+    "bootstrapperVersion": ""
   }
 ]
