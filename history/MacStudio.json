@@ -16,5 +16,11 @@
     "version": "0.751.0.7511587",
     "clientVersionUpload": "version-d50a025af5844206",
     "bootstrapperVersion": ""
+  },
+  {
+    "observedAt": "2026-12-18T18:55:32.160Z",
+    "version": "0.751.0.7511598",
+    "clientVersionUpload": "version-f891e49622e14d32",
+    "bootstrapperVersion": ""
   }
 ]
